@@ -1,0 +1,32 @@
+{
+    "historical_window": 30,
+    "prediction_horizon": 10,
+    "stride": 2,
+    "input_features": [
+        "x",
+        "y",
+        "z",
+        "vx",
+        "vy",
+        "vz"
+    ],
+    "target_features": [
+        "x",
+        "y",
+        "z"
+    ],
+    "input_shape": [
+        30,
+        6
+    ],
+    "output_shape": [
+        10,
+        3
+    ],
+    "train_trajectories": 42,
+    "validation_trajectories": 9,
+    "test_trajectories": 9,
+    "train_samples": 5502,
+    "validation_samples": 1179,
+    "test_samples": 1179
+}
